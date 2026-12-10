@@ -22,7 +22,7 @@ Before any security configuration can begin, the Zava Corporation environment mu
 
 Every subsequent lab depends on the agents, identities, and files created here. Complete all three exercises in order before proceeding to Lab 01.
 
-   >[!Note] In a real-world environment, the responsibilities outlined here would be distributed across multiple personas — such as developers, IT administrators, security administrators, and compliance officers — each operating with scoped permissions aligned to the principles of least privilege and Zero Trust. However, due to time and environment constraints, this lab does not replicate that separation of duties. All setup and configuration tasks will be performed by a single persona: the MOD Administrator, who holds the Global Administrator role in Microsoft.
+>[!Note] In a real-world environment, the responsibilities outlined here would be distributed across multiple personas — such as developers, IT administrators, security administrators, and compliance officers — each operating with scoped permissions aligned to the principles of least privilege and Zero Trust. However, due to time and environment constraints, this lab does not replicate that separation of duties. All setup and configuration tasks will be performed by a single persona: the MOD Administrator, who holds the Global Administrator role in Microsoft.
 
 ---
 
