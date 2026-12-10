@@ -508,7 +508,7 @@ Estimated time: **30 minutes**
 
 1. On the **Policy mode** page, select **Turn the policy on immediately**. Select **Next**.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/scrtyagnt365depth/refs/heads/main/Lab%2004/media/image82.png)-->
+    <!--![](https://raw.githubusercontent.com/technofocus-pte/scrtyagnt365depth/refs/heads/main/Lab%2004/media/image82.png)-->
 
 1. On the **Review and finish** page, review the policy configuration and select **Submit**.
 
